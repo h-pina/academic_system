@@ -9,10 +9,7 @@ out/
 *.tsbuildinfo
 next-env.d.ts
 
-# Environment files (keep examples)
-.env
-.env.*
-!.env.example
+# Environment files are committed on purpose (presentation project, dev-only values)
 
 # Logs
 *.log
